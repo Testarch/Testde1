@@ -1,0 +1,24 @@
+{
+  "servers": {
+    "MultiAzureSqlMcpServer": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "MultiAzureSql.McpServer.csproj"
+      ],
+      "env": {
+        "AZURESQL_DB1_NAME": "kpmgdb",
+        "AZURESQL_DB2_NAME": "quicknew_2024-09-30T15-13Z",
+       
+
+        "AZURESQL_DB1_CONN": "${env:AZURESQL_DB1_CONN}",
+        "AZURESQL_DB2_CONN": "${env:AZURESQL_DB2_CONN}"
+       
+      }
+    
+      
+    }
+  }
+}
